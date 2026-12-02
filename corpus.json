@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/trenque-lauquen/acts",
+ "path": "argentina/buenos-aires/trenque-lauquen/acts",
+ "acts": 217,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Trenque Lauquen (SIBOM)",
+ "name": "Trenque Lauquen",
+ "code": "AR-B-TRENQUE-LAUQUEN",
+ "language": "es",
+ "coverage": "217 acts, 217 dated versions from 2018-08-26 to 2026-07-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-08-26",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Trenque Lauquen (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
